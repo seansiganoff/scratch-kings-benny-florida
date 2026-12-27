@@ -1,0 +1,130 @@
+
+
+.reviews-section-container {
+    width: 100%;
+    background-image: linear-gradient(to bottom, rgb(255, 255, 255), rgb(221, 221, 221), rgb(151, 151, 151));
+    display: block;
+    padding: 3rem 10px;
+    margin: 0 auto;
+    color: black;
+    text-align: center;
+}
+.reviews-section-container a {
+    margin: 0;
+    padding: 0;
+}
+.google-logo {
+    width: 10%;
+}
+
+.click-here-btn {
+    background-color: rgba(22, 215, 5, 0.589);
+    padding: 5px;
+    width: 30%;
+    margin: 0 auto;
+    border-radius: 30px;
+    box-shadow: 0px 0px 45px 2px rgba(0, 0, 0, 0.427);
+}
+
+.five-star-logo {
+    width: 30%;
+}
+
+.reviews-box-container {
+    display: flex;
+    justify-content: center;
+    align-items: top;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.reviews-box {
+    background-color: rgb(255, 255, 255);
+    width: 27%;
+    text-align: left;
+    border-radius: 15px;
+    padding: 1rem;
+    box-shadow: 0px 0px 45px 2px rgba(0, 0, 0, 0.308);
+    margin: 0 15px;
+    font-size: x-small;
+}
+.reviews-section-container h2 {
+    margin-left: 3rem;
+}
+
+
+.reviews-div {
+    text-align: center;
+    
+}
+
+.reviews-div button {
+    padding: 15px 20px;
+    border-radius: 30px;
+    background-color: rgb(246, 36, 36);
+    font-size: large;
+    color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: none;
+}
+
+.reviews-div button p {
+    font-size: small;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+
+.reviews-div button a:link, .reviews-div button a:visited {
+    color: rgb(255, 255, 255);
+    
+}
+
+
+
+
+@media only screen and (max-width: 1200px) {
+    .click-here-btn {
+        width: 60%;
+        padding: 0.5rem 1rem;
+        font-size: x-small;
+    }
+    .google-logo {
+        width: 250px;
+    }
+    .reviews-box-container {
+        display: block;
+        width: 100%;
+        
+    }
+    .reviews-box {
+        width: 95%;
+        margin: 1rem auto;
+    }
+    .reviews-section-container {
+        padding-bottom: 0;
+    }
+    .five-star-logo {
+        width: 100px;
+    }
+}
+
+
+
+
+
+
+@media only screen and (max-width: 600px) {
+    .reviews-div button {
+        font-size: medium;
+        padding: 20px 30px;
+    }
+    .reviews-div button p {
+        font-size: xx-small;
+    }
+    .google-logo {
+        width: 50%;
+    }
+    .click-here-btn {
+        font-size: xx-small;
+    }
+}
