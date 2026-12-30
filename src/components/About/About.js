@@ -24,8 +24,7 @@ const About = () => {
             </div>
 
             <div className='about-why-us'>
-              <h2>WHY US?</h2>
-              <br /><br />
+              <h2 style={{marginTop: '1rem'}}>WHY US?</h2>
               
               <div className='about-list-items'>
                 <img style={{width: '45px'}}  src={(require('../../images/gold-check-mark.jpg'))} alt='gold check mark' />
