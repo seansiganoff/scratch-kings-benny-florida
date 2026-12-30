@@ -3,6 +3,7 @@ import './Home.css';
 import Services from '../Services/Services';
 import About from '../About/About';
 import ReviewsSection from '../ReviewsSection/ReviewsSection';
+import VideoSection from '../VideoSection/VideoSection';
 
 const Home = () => {
   return (
@@ -16,6 +17,7 @@ const Home = () => {
       {<About />}
       {<Services />}
       {<ReviewsSection />}
+      {<VideoSection />}
     
     </>
   )

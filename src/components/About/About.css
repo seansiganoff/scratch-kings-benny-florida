@@ -6,7 +6,7 @@
     align-items: top;
     padding: 4rem 3rem;
     font-family: Georgia, 'Times New Roman', Times, serif;
-    background-image: linear-gradient(to top, rgb(255, 255, 255), rgb(192, 2, 2), rgb(255, 255, 255));
+    background-image: linear-gradient(to top, rgb(255, 255, 255), rgb(77, 76, 76), rgb(255, 255, 255));
 }
 
 
@@ -17,7 +17,7 @@
     margin: 3rem 1rem;
     padding: 3rem 35px;
     line-height: 29px;
-    background: white;
+    background: rgba(251, 192, 0, 0.158);
     box-shadow: 0px 0px 45px 2px rgba(106, 106, 106, 0.253);
     border-radius: 30px;
     border: 2px dotted gold;
@@ -45,7 +45,7 @@
 .about-us-text-container p {
     margin: 0;
     font-size: medium;
-    color: rgb(56, 56, 56);
+    color: rgb(255, 255, 255);
     word-break: keep-all;
     padding-left: 5px;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
@@ -119,7 +119,7 @@
 @media only screen and (max-width: 1200px) {
     .about {
         display: block;
-        padding: 3rem 15px;
+        padding: 4rem 15px 5rem 15px;
     }
     .about-us-text-container {
         width: 80%;
@@ -160,9 +160,7 @@
     .about h2 {
         font-size: medium;
     }
-    .about-why-us h3 {
-        font-size: small;
-    }
+    
     
 }
 

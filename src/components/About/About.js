@@ -8,7 +8,7 @@ const About = () => {
         <div className="about">
           
             <div  className="about-us-text-container">
-              <h2 style={{color: 'red'}}>Our Commitment</h2>
+              <h2 style={{color: 'white'}}>Our Commitment</h2>
               <h5 style={{color: 'gold'}}>About Us</h5>
               
                 <p>
