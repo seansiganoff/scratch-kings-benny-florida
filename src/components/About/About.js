@@ -27,13 +27,31 @@ const About = () => {
               <h2>WHY US?</h2>
               <br /><br />
               
-              <ul>
-                <li className='about-list-items'><h3>We Come To You</h3></li>
-                <li className='about-list-items'><h3>Same Day Service</h3></li>
-                <li className='about-list-items'><h3>No Rental Needed</h3></li>
-                <li className='about-list-items'><h3>Guaranteed Results</h3></li>
-                <li className='about-list-items'><h3>No Carfax Report</h3></li>
-              </ul>
+              <div className='about-list-items'>
+                <img style={{width: '45px'}}  src={(require('../../images/gold-check-mark.jpg'))} alt='gold check mark' />
+                <h3>We Come To You</h3>   
+              </div>
+              <div className='about-list-items'>
+                <img style={{width: '45px'}} src={(require('../../images/gold-check-mark.jpg'))} alt='gold check mark' />
+                <h3>Same Day Service</h3>
+              </div>
+              <div className='about-list-items'>
+                <img style={{width: '45px'}} src={(require('../../images/gold-check-mark.jpg'))} alt='gold check mark' />
+                <h3>No Rental Needed</h3>
+              </div>
+              <div className='about-list-items'>
+                <img style={{width: '45px'}} src={(require('../../images/gold-check-mark.jpg'))} alt='gold check mark' />
+                <h3>Guaranteed Results</h3>
+              </div>
+              <div className='about-list-items'>
+                <img style={{width: '45px'}} src={(require('../../images/gold-check-mark.jpg'))} alt='gold check mark' />
+                <h3>No Carfax Report</h3>
+              </div>
+                              
+                 
+                 
+                 
+                 
               
 
               

@@ -25,7 +25,7 @@
 
 .about-why-us {
     width: 30%;
-    padding: 1rem 7px 1rem 30px;
+    padding: 1rem 7px 1rem 0px;
     color: rgb(255, 255, 255);
     border-radius: 30px;
     margin-top: 3rem;
@@ -104,8 +104,10 @@
 
 
 .about-list-items {
-    list-style-type: circle;
-
+    display: flex;
+    align-items: center;
+    text-align: left;
+    padding: 10px 0px;
 }
 
 
@@ -122,20 +124,17 @@
         padding: 4rem 15px 5rem 15px;
     }
     .about-us-text-container {
-        width: 80%;
+        width: 70%;
         padding: 2rem 20px;
         margin: 0px auto;
-
     }
     .about-why-us {
-        width: 80%;
-        border-radius: 30px;
-        border-bottom: red;
-        border-top: black;
+        width: 70%;
         padding-bottom: 1rem;
-        padding-left: 1.5rem;
         margin: 0 auto;
         margin-top: 2rem;
+        
+        padding-left: 1rem;
     }
     .about-why-us h2 {
         margin-bottom: 2rem
@@ -158,7 +157,7 @@
         font-size: x-small;
     }
     .about h2 {
-        font-size: medium;
+        font-size: large;
     }
     
     
@@ -182,4 +181,12 @@
         padding-right: 10px;
     }
     
+}
+@media only screen and (max-width: 400px) {
+    .about h2 {
+        font-size: medium;
+    }
+    .about h3 {
+        font-size: small;
+    }
 }
